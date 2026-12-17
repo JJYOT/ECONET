@@ -512,18 +512,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${box(560, 126, 124, 42, lbl.pump, sPow(liquidActive ? res.pNesteUlkoinen : null), liquidActive ? cExt : cBorder)}
             </g>
 
-            <!-- Pump P40.1 -->
+            <!-- Pump P40 -->
             <circle cx="382" cy="186" r="12" fill="${cCard}" stroke="${cText}" stroke-width="1.75" />
             <polygon points="376,180 388,180 382,193" fill="${cText}" />
-            <text x="398" y="189" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" fill="${cMuted}">P40.1 · ${escapeHtml(sFlowLiq(inp.flowLiquid))}</text>
+            <text x="398" y="189" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" fill="${cMuted}">P40 · ${escapeHtml(sFlowLiq(inp.flowLiquid))}</text>
 
             <!-- Supply Flow Temp (TE40 / GT40) -->
             ${box(414, 204, 104, 36, `${sns.s40} (${lbl.meno})`, sTemp(liquidActive ? inp.gt40 : null), liquidActive ? cLiquidSupply : cBorder)}
 
             <!-- Liquid Power Badges & Return Temp (TE41 / GT41) on Left -->
             ${box(204, 82, 104, 36, `${lbl.p} (${lbl.neste})`, sPow(res.pNestePoisto), cBorder)}
-            ${box(204, 136, 104, 36, `${lbl.t} (${lbl.neste})`, sPow(res.pNesteTulo), cBorder)}
-            ${box(204, 204, 104, 36, `${sns.s41} (${lbl.paluu})`, sTemp(liquidActive ? inp.gt41 : null), liquidActive ? cLiquidReturn : cBorder)}
+            ${box(204, 136, 104, 36, `${sns.s41} (${lbl.paluu})`, sTemp(liquidActive ? inp.gt41 : null), liquidActive ? cLiquidReturn : cBorder)}
+            ${box(204, 204, 104, 36, `${lbl.t} (${lbl.neste})`, sPow(res.pNesteTulo), cBorder)}
 
             <!-- Efficiency Summary Panel (Left Middle) -->
             <rect x="20" y="94" width="166" height="132" rx="8" fill="${cCard}" stroke="${cBorder}" stroke-width="1.25" />
@@ -660,10 +660,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${box(250, 158, 90, 40, lbl.pump, sPow(liquidActive ? res.pNesteUlkoinen : null), liquidActive ? cExt : cBorder)}
             </g>
 
-            <!-- Pump P40.1 -->
+            <!-- Pump P40 -->
             <circle cx="204" cy="224" r="11" fill="${cCard}" stroke="${cText}" stroke-width="1.6" />
             <polygon points="198,219 210,219 204,230" fill="${cText}" />
-            <text x="220" y="227" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" fill="${cMuted}">P40.1 · ${escapeHtml(sFlowLiq(inp.flowLiquid))}</text>
+            <text x="220" y="227" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" fill="${cMuted}">P40 · ${escapeHtml(sFlowLiq(inp.flowLiquid))}</text>
 
             <!-- Supply Flow Temp (TE40 / GT40) -->
             ${box(218, 246, 122, 36, `${sns.s40} (${lbl.meno})`, sTemp(liquidActive ? inp.gt40 : null), liquidActive ? cLiquidSupply : cBorder)}
